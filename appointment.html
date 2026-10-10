@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Appointment - Yamini's Boutique</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Book Appointment</h2>
+
+        <form id="appointmentForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Full Name"
+                required>
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Phone Number"
+                required>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email"
+                required>
+
+            <input
+                type="date"
+                id="date"
+                required>
+
+            <input
+                type="time"
+                id="time"
+                required>
+
+            <select id="service" required>
+
+                <option value="">Select Service</option>
+
+                <option value="Designer Blouse Stitching">
+                    Designer Blouse Stitching
+                </option>
+
+                <option value="Bridal Wear">
+                    Bridal Wear
+                </option>
+
+                <option value="Designer Lehenga">
+                    Designer Lehenga
+                </option>
+
+                <option value="Alteration">
+                    Alteration
+                </option>
+
+            </select>
+
+            <textarea
+                id="details"
+                placeholder="Additional Details"></textarea>
+
+            <button type="submit">
+                Book Appointment
+            </button>
+
+        </form>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>
