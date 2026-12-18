@@ -880,7 +880,6 @@ background-size:cover;
 background-position:center;
 
 }
-<<<<<<< HEAD
 .services-container{
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
@@ -1127,7 +1126,7 @@ background:#a3154d;
 .book-btn:hover {
     background-color: #ad1457;
     color: white;
-=======
+}
 
 .gallery img{
 transition:.4s;
@@ -1137,5 +1136,4 @@ border-radius:15px;
 .gallery img:hover{
 transform:scale(1.08);
 box-shadow:0 15px 35px rgba(0,0,0,.3);
->>>>>>> origin/main
 }
