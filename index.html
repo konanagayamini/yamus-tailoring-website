@@ -7,7 +7,7 @@
 
     <title>Yamini's Boutique</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=4">
 </head>
 
 <body>
@@ -20,7 +20,12 @@
             Yamini's Boutique
         </div>
 
-        <nav>
+        <details class="menu-toggle">
+            <summary aria-controls="main-nav">
+                <span>Menu</span><span>Close</span>
+            </summary>
+        </details>
+        <nav id="main-nav" aria-label="Main">
             <a href="index.html">Home</a>
             <a href="#about">About</a>
             <a href="#services">Services</a>
@@ -33,6 +38,7 @@
         </a>
 
     </header>
+    <script src="navigation.js?v=3"></script>
 
 
     <!-- ================= HOME ================= -->
